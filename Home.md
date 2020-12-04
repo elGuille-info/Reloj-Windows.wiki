@@ -25,3 +25,7 @@ También puedes acoplarla en la parte superior izquierda o derecha, en esos caso
 Y esto es casi todo... creo... en el menú de opciones (en el botón que hay abajo a la derecha) están todas las opciones de uso disponibles.
 
 ¡Disfrútala! :-)
+
+## Algunas capturas
+
+[Reloj Windows (capturas)](https://github.com/elGuille-info/Reloj-Windows/wiki/Reloj-Windows-(C%23))
